@@ -1,5 +1,3 @@
-## Dataset information
-
 the dataset consist of
 
 ![image](https://github.com/user-attachments/assets/b147768b-531b-46d6-8071-4b875f44fbda)
